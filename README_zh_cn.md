@@ -1,5 +1,10 @@
 # RDPBlocker
 
+> [!IMPORTANT]
+> 此项目已经停止维护，请考虑使用 [fort-tunnel](https://github.com/wevsty/fort-tunnel) / [fort-tunnel-setup](https://github.com/wevsty/fort-tunnel-setup) 作为替代品。
+> fort-tunnel 可作为前置代理为 RDP/SSH 等服务提供额外的认证层。
+> fort-tunnel-setup 则为服务器和客户端使用 fort-tunnel 提供了便利。
+
 RDPBlocker是一款防止针对 RDP(Remote Desktop Protocol) 服务进行暴力密码破解的工具。
 
 本工具由 CPP 开发，专为 Windows 设计的，优点是使用简单、体积小、安装方便。

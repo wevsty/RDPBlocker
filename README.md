@@ -1,5 +1,8 @@
 # RDPBlocker
 
+> [!IMPORTANT]
+> This project is no longer maintained; please consider using [fort-tunnel](https://github.com/wevsty/fort-tunnel) / [fort-tunnel-setup](https://github.com/wevsty/fort-tunnel-setup) as an alternative.
+
 RDPBlocker is a tool to prevent brute force password cracking against RDP (Remote Desktop Protocol) services.
 
 This tool is developed by cpp and designed for Windows, with the advantages of simplicity of use, small size and easy installation.
